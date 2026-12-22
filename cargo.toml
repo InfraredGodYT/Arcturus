@@ -1,7 +1,7 @@
 [package]
 name = "arcturus-lang"
-version = "0.1.0"
-edition = "2027"
+version = "0.0.0"
+edition = "2024"
 license = "MIT OR Apache-2.0"
 description = "A statically typed language that's quick to write and hard to break."
 repository = "https://github.com/InfraredGodYT/arcturus"
