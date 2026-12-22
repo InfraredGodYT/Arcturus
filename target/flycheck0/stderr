@@ -1,2 +1,2 @@
-    Checking arcturus-lang v0.0.0 (D:\Arcturus)
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.19s
+    Blocking waiting for file lock on package cache
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.04s
