@@ -16,23 +16,23 @@ A simple, statically typed language with Luau-style syntax, ARC memory managemen
 
 ```luau
 struct Vec2
-    x: number
-    y: number
+    x: int
+    y: int
 end
 
 class Player
     name: string
     position: Vec2
-    health: number
+    health: int
 end
 
-local function damage(target: Player, amount: number): number
+local function damage(target: Player, amount: int): int
     target.health -= amount -- class: changes the caller's object
     return target.health
 end
 
 const hero = Player({name = "Foo", position = Vec2({x = 0, y = 0}), health = 100})
-local remaining = damage(hero, 25) -- inferred as number
+local remaining = damage(hero, 25) -- inferred as int
 
 local spot = hero.position -- struct: spot is a copy
 spot.x = 10 -- hero.position.x is still 0
